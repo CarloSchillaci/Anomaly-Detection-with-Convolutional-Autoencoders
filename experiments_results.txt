@@ -1,0 +1,28 @@
+Enhanced Anomaly Detection Results
+==================================================
+
+All Configuration Results (Development Set):
+
+original:
+  AUC: 0.8496
+  Avg Precision: 0.3662
+  F1 (optimal): 0.4431
+  F1 (percentile): 0.3509
+
+deeper_network:
+  AUC: 0.8979
+  Avg Precision: 0.5038
+  F1 (optimal): 0.5310
+  F1 (percentile): 0.4992
+
+wide_shallow:
+  AUC: 0.8149
+  Avg Precision: 0.3209
+  F1 (optimal): 0.3908
+  F1 (percentile): 0.3104
+
+Best Model: deeper_network
+Final Test Results:
+  AUC: 0.6866
+  Average Precision: 0.1887
+  Best F1: 0.2702

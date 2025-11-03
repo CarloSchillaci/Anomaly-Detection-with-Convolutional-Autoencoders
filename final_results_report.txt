@@ -1,0 +1,12 @@
+Anomaly Detection Final Results
+==================================================
+
+Best Model: deeper_network
+Development Results (Digit 8 as Anomaly):
+  AUC: 0.9033
+  F1 (optimal): 0.5350
+  F1 (95th percentile): 0.5016
+Test Results (Digit 4 as Anomaly):
+  AUC: 0.7212
+  Average Precision: 0.2038
+  Best F1 Score: 0.2938
